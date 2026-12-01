@@ -69,7 +69,7 @@ def pokedex_html(selected,featured,season,cfg,mode):
 <p align="left"><sub>Date-seeded lineup · Pokémon sprites served directly from PokéAPI sprite repository · {season.upper()} theme</sub></p>
 </div>'''
 def make_header():
-    roles=["PYTHON DEVELOPER","AI / ML EXPLORER","DATA ENGINEERING","SOFTWARE BUILDER"]
+    roles=["Python, SQL, AI"]
     anim=[]
     for i,role in enumerate(roles):
         anim.append(f'<text x="62" y="178" fill="#fff" font-family="JetBrains Mono,monospace" font-size="25" opacity="0">{role}<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.78;1" dur="4.6s" begin="{i*4.6}s" repeatCount="indefinite"/></text>')
